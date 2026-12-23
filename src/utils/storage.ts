@@ -1,5 +1,6 @@
 import { createEmptyPokedex, type PokedexEntry, type PokedexState } from '../core/gameEngine.ts';
 
+// Keep legacy storage key unchanged so players retain saved Factor-Dex progress.
 const POKEDEX_KEY = 'fmb:pokedex:v1';
 const MUTE_KEY = 'fmb:sfx-muted:v1';
 

@@ -60,7 +60,7 @@ export function MathPrimerModal({ open, onClose }: MathPrimerModalProps) {
               </li>
               <li>
                 When only a single prime remains, the boss transforms into a radiant{' '}
-                <strong>Golden Atomic</strong> and is automatically captured into your Pokédex! Cards lock so you
+                <strong>Golden Atomic</strong> and is automatically captured into your Factor-Dex! Cards lock so you
                 never divide down to <code>1</code>.
               </li>
             </ul>

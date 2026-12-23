@@ -1,0 +1,16 @@
+# Exclude repository metadata, tests, and local scratch files while keeping
+# dist/, dist-server/, package.json, and node_modules/ available for
+# both `docker build` and `gcloud alpha run deploy --no-build`.
+.git/
+.gitignore
+.github/
+tests/
+coverage/
+.env
+.env.*
+*.log
+.DS_Store
+project.md
+task.md
+ACTIVITY_LOG.md
+AGENTS.md

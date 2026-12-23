@@ -167,7 +167,7 @@ describe('gameEngine state machine', () => {
     expect(summary).toContain('🟡');
   });
 
-  it('tracks Golden Atomic captures in Pokédex state accurately', () => {
+  it('tracks Golden Atomic captures in Factor-Dex state accurately', () => {
     let dex = createEmptyPokedex();
     dex = recordCaptureInPokedex(dex, 7, 2520, 7, 3050, '2026-12-23T00:00:00.000Z');
     dex = recordCaptureInPokedex(dex, 7, 210, 3, 900, '2026-12-23T00:01:00.000Z');

@@ -302,7 +302,7 @@ export function App() {
             onClick={() => setPokedexOpen(true)}
           >
             <Sparkles size={16} aria-hidden="true" />
-            <span>Pokédex</span>
+            <span>Factor-Dex</span>
             <span className="pill-count">{uniquePrimesCaptured}</span>
           </button>
 

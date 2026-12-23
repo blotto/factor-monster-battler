@@ -8,7 +8,7 @@ A 100% browser-based tactical math card-battler inspired by [Prime Studio's Prim
 
 Every composite boss (`36` up to Mega-Boss `2,520`, Daily Challenge bosses, Endless Arena waves, and any Custom Boss up to `1,000,000`) is rendered live as a pulsing geometric **Prime Factorization Organism** whose concentric shield rings equal its prime-factor depth **Ω(n)**.
 
-Play **Prime Attack Cards** (`÷2`, `÷3`, `÷5`, `÷7`, `÷11`, `÷13`, plus dynamic glowing **WILD ÷p** cards whenever a composite carries larger prime factors) to peel off shield rings in real time until only a single radiant **Golden Atomic** prime remains — automatically captured into your persistent **Atomic Pokédex**.
+Play **Prime Attack Cards** (`÷2`, `÷3`, `÷5`, `÷7`, `÷11`, `÷13`, plus dynamic glowing **WILD ÷p** cards whenever a composite carries larger prime factors) to peel off shield rings in real time until only a single radiant **Golden Atomic** prime remains — automatically captured into your persistent **Atomic Factor-Dex**.
 
 - **Zero external audio or image assets**: Retro harmonic Web Audio API synthesizer + live geometric SVG rendering.
 - **Educational mental-math hints**: Divisibility scanner clues teach digit-sum, parity, alternating-sum, and square-root intuition rather than dumping the answer.

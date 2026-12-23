@@ -35,23 +35,23 @@ export function PokedexDrawer({
       className="modal-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-labelledby="pokedex-drawer-title"
+      aria-labelledby="factor-dex-drawer-title"
       onClick={onClose}
     >
       <aside className="drawer-panel" onClick={(e) => e.stopPropagation()}>
         <div className="drawer-header">
           <div>
             <p className="eyebrow">Golden Atomic Registry</p>
-            <h2 id="pokedex-drawer-title" className="drawer-title">
+            <h2 id="factor-dex-drawer-title" className="drawer-title">
               <Sparkles size={20} className="icon-gold" aria-hidden="true" />
-              Atomic Pokédex
+              Atomic Factor-Dex
             </h2>
           </div>
           <button
             type="button"
             className="icon-btn"
             onClick={onClose}
-            aria-label="Close Atomic Pokédex"
+            aria-label="Close Atomic Factor-Dex"
           >
             <X size={20} />
           </button>
@@ -125,7 +125,7 @@ export function PokedexDrawer({
               onClick={() => setConfirmReset(true)}
             >
               <RotateCcw size={14} aria-hidden="true" />
-              Reset Local Pokédex
+              Reset Local Factor-Dex
             </button>
           ) : (
             <div className="confirm-reset-row">

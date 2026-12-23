@@ -1,0 +1,10 @@
+.git/
+.github/
+node_modules/
+dist/
+dist-server/
+coverage/
+.env
+.env.*
+*.log
+.DS_Store
